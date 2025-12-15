@@ -1,0 +1,38 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+npm-debug.*
+expo-error.log
+*.log
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.expo/web-build/
+
+# macOS
+.DS_Store
+
+# Editors / tooling
+.vscode/
+.idea/
+.cursor/
+
+# Tests / coverage
+coverage/
+.nyc_output/
+
+# Temp
+tmp/
+
+# Environment
+.env
+config.env
+
+
+
+
